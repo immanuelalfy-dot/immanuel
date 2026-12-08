@@ -1,0 +1,37 @@
+*{
+    margin: 0px;
+}
+.sidemargin
+{
+    background-color: rgb(94, 3, 94);
+    width: 200px;
+    height: 740px;
+    position: relative;
+    left: 1300px;
+}
+.sidediv
+{
+    background-color: rgb(162, 34, 162);
+    width: 500px;
+    height: 650px;
+    position: relative;
+    left: 900px;
+    bottom: 670px;
+    box-shadow: 2px 2px 2px;
+
+}
+.logo
+{
+    color: rgb(94, 3, 94);
+    position: relative;
+    bottom: 1370px;
+    left: 1000px;
+}
+.img 
+{
+    height: 300px;
+    width: 350px;
+    position: relative;
+    bottom: 1200px;
+    left: 1000px;
+}

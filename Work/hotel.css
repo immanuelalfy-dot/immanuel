@@ -1,0 +1,14 @@
+*{
+    margin: 0px;
+}
+.dblock
+{
+    height: 624px;
+}
+.caption
+{
+  position: relative;
+  left: 600px;
+  bottom: 600px;  
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
